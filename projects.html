@@ -14,7 +14,7 @@
 <style>
 /* Layout: workshop-label system shared with index.html. Palette: black structure, neutral grays, one violet accent with a lavender highlight wash */
 :root{
-  --bg:#efeff1;--panel:#fafafa;--ink:#16151a;--muted:#55535c;--line:#16151a;--grid:rgba(22,21,26,.26);
+  --bg:#efeff1;--panel:#fafafa;--ink:#16151a;--muted:#55535c;--line:#16151a;--grid:rgba(22,21,26,.14);
   --accent:#4b2380;--onaccent:#ffffff;--hl:#dccdf0;--onhl:#16151a;--tape:#16151a;--tapeink:#efeff1;
   --foot:#16151a;--onfoot:#efeff1;--shadow:#4b2380;
   --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
@@ -22,9 +22,9 @@
   --mono:"Overpass Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.2);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--shadow:#b597e6;color-scheme:dark}}
+  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.11);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--shadow:#b597e6;color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.2);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--shadow:#b597e6;color-scheme:dark}
+  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.11);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--shadow:#b597e6;color-scheme:dark}
 body{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
 a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 5px var(--bg)}
@@ -52,7 +52,7 @@ h1 em,h1 mark{font-style:normal;background:var(--hl);color:var(--onhl);padding:0
 .project-card{min-height:220px;display:grid;place-items:center;padding:24px;background:#fafafa;border:2px solid var(--line);color:#16151a;text-decoration:none}
 a.project-card{transition:transform .15s,box-shadow .15s}
 a.project-card:hover,a.project-card:focus-visible{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--shadow),6px 6px 0 2px var(--line)}
-.project-card img{display:block;width:min(100%,180px);aspect-ratio:1;object-fit:contain}
+.project-card img{display:block;width:min(100%,180px);height:auto;aspect-ratio:1;object-fit:contain}
 .project-card img.wide{width:min(100%,220px);aspect-ratio:2/1}
 .project-card img.logo-wide{width:min(100%,240px);aspect-ratio:auto;height:auto}
 .sitefoot{margin-top:32px}
@@ -66,12 +66,13 @@ a.project-card:hover,a.project-card:focus-visible{transform:translate(-3px,-3px)
 </style>
 </head>
 <body>
-<main class="wrap">
+<div class="wrap">
   <nav class="topnav" aria-label="Main navigation">
     <a class="brand" href="index.html"><span class="i">B</span>ready Web Studios</a>
     <a href="index.html">&larr; Home</a>
   </nav>
 
+  <main>
   <header class="hero panel-hero">
     <div class="eyebrow">Selected work · Website design and development</div>
     <h1>Good work.<br><em>Good people.</em></h1>
@@ -80,18 +81,19 @@ a.project-card:hover,a.project-card:focus-visible{transform:translate(-3px,-3px)
 
   <div class="sec-head"><h2>Client sites</h2><div class="r"></div><span class="eyebrow">6 live</span></div>
   <section class="projects" aria-label="Project logos">
-    <a class="project-card" href="https://alwaysbready.me" target="_blank" rel="noopener noreferrer" aria-label="Visit the Always Bready website (opens in a new tab)"><img src="Logo.jpeg" alt="Always Bready"></a>
-    <a class="project-card" href="https://www.polybelle.me" target="_blank" rel="noopener noreferrer" aria-label="Visit the Polybelle website (opens in a new tab)"><img class="logo-wide" src="images/clients/polybelle.png" alt="Polybelle Events Hall &amp; Studio"></a>
-    <a class="project-card" href="https://arbabkebab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Arbab Kebab website (opens in a new tab)"><img src="images/clients/arbab-kebab.jpg" alt="Arbab Kebab"></a>
-    <a class="project-card" href="https://febys.vercel.app/?preview=febys-preview" target="_blank" rel="noopener noreferrer" aria-label="Visit the Feby's website (opens in a new tab)"><img class="wide" src="images/clients/febys.png" alt="Feby's"></a>
-    <a class="project-card" href="https://reecemusic.com" target="_blank" rel="noopener noreferrer" aria-label="Visit the Reece Music website (opens in a new tab)"><img src="images/clients/reece-music.jpg" alt="Reece Music"></a>
-    <a class="project-card" href="https://bigmotorsco.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Big Motors Co. website (opens in a new tab)"><img class="wide" src="images/clients/big-motors.png" alt="Big Motors Co."></a>
+    <a class="project-card" href="https://alwaysbready.me" target="_blank" rel="noopener noreferrer" aria-label="Visit the Always Bready website (opens in a new tab)"><img src="images/clients/always-bready.webp" width="480" height="480" alt="Always Bready"></a>
+    <a class="project-card" href="https://www.polybelle.me" target="_blank" rel="noopener noreferrer" aria-label="Visit the Polybelle website (opens in a new tab)"><img class="logo-wide" src="images/clients/polybelle.webp" width="480" height="86" alt="Polybelle Events Hall &amp; Studio"></a>
+    <a class="project-card" href="https://arbabkebab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Arbab Kebab website (opens in a new tab)"><img src="images/clients/arbab-kebab.webp" width="400" height="400" alt="Arbab Kebab"></a>
+    <a class="project-card" href="https://febys.vercel.app/?preview=febys-preview" target="_blank" rel="noopener noreferrer" aria-label="Visit the Feby's website (opens in a new tab)"><img class="wide" src="images/clients/febys.webp" width="480" height="255" alt="Feby's"></a>
+    <a class="project-card" href="https://reecemusic.com" target="_blank" rel="noopener noreferrer" aria-label="Visit the Reece Music website (opens in a new tab)"><img src="images/clients/reece-music.webp" width="320" height="320" alt="Reece Music"></a>
+    <a class="project-card" href="https://bigmotorsco.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Big Motors Co. website (opens in a new tab)"><img class="wide" src="images/clients/big-motors.png" width="175" height="102" alt="Big Motors Co."></a>
   </section>
+  </main>
 
   <footer class="sitefoot">
     <span>Bready Web Studios · Dubai, UAE</span><a href="pricing.html">Pricing</a>
   </footer>
-</main>
+</div>
 <script src="track.js" defer></script>
 </body>
 </html>

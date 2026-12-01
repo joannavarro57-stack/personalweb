@@ -17,7 +17,7 @@
 <style>
 /* Layout: workshop-label system shared with index.html. Palette "Ink, Graphite & One Violet": black ink/lines/tape, neutral gray paper, violet accent only on featured card + primary CTA, lavender highlight wash. */
 :root{
-  --bg:#efeff1;--panel:#fafafa;--ink:#16151a;--muted:#55535c;--line:#16151a;--grid:rgba(22,21,26,.26);
+  --bg:#efeff1;--panel:#fafafa;--ink:#16151a;--muted:#55535c;--line:#16151a;--grid:rgba(22,21,26,.14);
   --accent:#4b2380;--onaccent:#ffffff;--hl:#dccdf0;--onhl:#16151a;--tape:#16151a;--tapeink:#efeff1;
   --foot:#16151a;--onfoot:#efeff1;--cta:#4b2380;--oncta:#ffffff;--shadow:#4b2380;
   --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
@@ -25,9 +25,9 @@
   --mono:"Overpass Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.2);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--cta:#b597e6;--oncta:#121214;--shadow:#b597e6;color-scheme:dark}}
+  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.11);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--cta:#b597e6;--oncta:#121214;--shadow:#b597e6;color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.2);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--cta:#b597e6;--oncta:#121214;--shadow:#b597e6;color-scheme:dark}
+  --bg:#121214;--panel:#1b1b1f;--ink:#ececef;--muted:#a3a1ab;--line:#ececef;--grid:rgba(236,236,239,.11);--accent:#b597e6;--onaccent:#121214;--hl:#4a2a82;--onhl:#f3effa;--tape:#ececef;--tapeink:#121214;--foot:#2a292f;--onfoot:#ececef;--cta:#b597e6;--oncta:#121214;--shadow:#b597e6;color-scheme:dark}
 body{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
 a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 5px var(--bg)}
@@ -69,12 +69,13 @@ section{margin-top:18px}
 .pkg-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:10px!important;border-bottom:2px solid var(--line);background:var(--bg)}
 .pkg.featured .pkg-head{background:var(--accent);color:var(--onaccent)}
 .pkg h3{font:900 26px/1 var(--display);text-transform:uppercase}
-.pkg .tag{font-size:10.5px}
+.pkg .tag{font-size:11px}
 .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .price .from{font:12px var(--mono);color:var(--muted);text-transform:uppercase}
 .price .amt{font:900 54px/1 var(--display);font-variant-numeric:tabular-nums}
 .price .cur{font:600 13px var(--mono)}
 .muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .was{font-size:1.1rem;color:var(--muted);text-decoration-thickness:2px}
 .save{font-size:11px;background:var(--hl);color:var(--onhl);border:2px solid var(--line);padding:1px 7px}
 .meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));font:600 11.5px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.04em;border-block:2px solid var(--line);padding:0!important}
@@ -104,17 +105,19 @@ li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:10px
 .btn{display:inline-block;background:var(--cta);color:var(--oncta);font:600 13px var(--mono);text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:14px 22px;border:2px solid var(--line);box-shadow:inset 0 -3px 0 rgba(0,0,0,.35)}
 .btn:hover{background:var(--hl);color:var(--onhl)}
 .btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;box-shadow:none}
+.cta-actions{display:grid;gap:10px;justify-items:start}
+.cta .alt{font:600 13px var(--mono);overflow-wrap:anywhere}
 .sitefoot{margin-bottom:40px}
 @media (max-width:900px){.packages{grid-template-columns:1fr}.terms{grid-template-columns:repeat(2,minmax(0,1fr))}.terms div:nth-child(2){border-right:0}.terms div:nth-child(-n+2){border-bottom:2px solid var(--line)}}
 @media (max-width:560px){header{padding:26px 20px}.care{grid-template-columns:1fr}.terms{grid-template-columns:1fr}.terms div{border-right:0!important;border-bottom:2px solid var(--line)}.terms div:last-child{border-bottom:0}.cta{padding:22px}}
 </style>
 </head>
 <body>
-<nav class="topnav">
+<nav class="topnav" aria-label="Main">
   <a class="brand" href="index.html"><span class="i">B</span>ready Web Studios</a>
   <a href="index.html">&larr; Home</a>
 </nav>
-<div class="wrap">
+<main class="wrap">
   <header>
     <span class="eyebrow">Bready Web Studios · Dubai</span>
     <h1>Websites for local businesses, <mark>priced up front</mark></h1>
@@ -127,7 +130,7 @@ li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:10px
       <article class="pkg">
         <div class="pkg-head"><h3>Starter</h3><span class="tag">Promo</span></div>
         <p class="muted">A one-page site that gets you found and gets you messages.</p>
-        <div class="price"><s class="was num" aria-label="Was AED 749">749</s><span class="amt">700</span><span class="cur">AED</span><span class="save num">Save AED 49</span></div>
+        <div class="price"><s class="was num"><span class="sr">Was AED </span>749</s><span class="amt">700</span><span class="cur">AED</span><span class="save num">Save AED 49</span></div>
         <div class="meta"><span>1 page</span><span>5–7 days</span><span>2 revisions</span></div>
         <ul>
           <li>About, services or menu highlights, hours and location</li>
@@ -219,9 +222,9 @@ li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:10px
 
   <section class="cta">
     <div><h2>Not sure which one fits?</h2><p>Send a message with your business name and what you want customers to do on the site. You'll get a fixed quote within a day.</p></div>
-    <a class="btn" href="#contact">Get a quote</a>
+    <div class="cta-actions"><a class="btn" href="https://wa.me/971564851757?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20website.%20Business%20name%3A%20" target="_blank" rel="noopener noreferrer">Get a quote on WhatsApp</a><a class="alt" href="mailto:breadywebstudios@gmail.com?subject=Website%20quote">or email breadywebstudios@gmail.com</a></div>
   </section>
-</div>
+</main>
 <footer class="sitefoot"><span>Bready Web Studios · Dubai, UAE</span><span>Prices in AED</span></footer>
 <script src="track.js" defer></script>
 </body>

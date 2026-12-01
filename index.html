@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#16151a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2316151a'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%23dccdf0'%3EJN%3C/text%3E%3C/svg%3E">
-<style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;-webkit-font-smoothing:antialiased}img{max-width:100%}[hidden]{display:none!important}html{scroll-behavior:smooth}</style>
+<style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;-webkit-font-smoothing:antialiased}img{max-width:100%}[hidden]{display:none!important}@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700;900&family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap">
@@ -20,27 +20,27 @@
 /* Layout: workshop-label system — grid-paper background, 2px black-bordered panels, condensed uppercase display, lavender highlighter marks, black "tape" labels and a single violet accent */
 :root{
   --bg:#efeff1; --panel:#fafafa; --surface:#fafafa; --ink:#16151a; --muted:#55535c; --line:#16151a;
-  --grid:rgba(22,21,26,.26); --accent:#4b2380; --onaccent:#ffffff; --hl:#dccdf0; --onhl:#16151a;
+  --grid:rgba(22,21,26,.14); --accent:#4b2380; --onaccent:#ffffff; --hl:#dccdf0; --onhl:#16151a;
   --tape:#16151a; --tapeink:#efeff1; --footer-bg:#16151a; --footer-ink:#efeff1; --chip:#efeff1;
   --tile:#fafafa; --tile-hover:#dccdf0;
   --step-navy:#16151a; --step-teal:#16151a; --step-end:#4b2380; --step-text:#fafafa; --step-end-text:#ffffff; --step-number:#c9b6ea;
-  --chart-in:#16151a; --chart-out:#76747f; --chart-stock:#b9b7c1; --chart-spend:#6b45a3;
+  --chart-in:#16151a; --chart-out:#76747f; --chart-stock:#8f8d98; --chart-spend:#6b45a3;
   --f-display:"Big Shoulders Display", Impact, "Arial Narrow", sans-serif;
   --f-body:"Overpass", "Helvetica Neue", Arial, sans-serif;
   --f-mono:"Overpass Mono", ui-monospace, Menlo, Consolas, monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#121214; --panel:#1b1b1f; --surface:#1b1b1f; --ink:#ececef; --muted:#a3a1ab; --line:#ececef;
-  --grid:rgba(236,236,239,.2); --accent:#b597e6; --onaccent:#121214; --hl:#4a2a82; --onhl:#f3effa;
+  --grid:rgba(236,236,239,.11); --accent:#b597e6; --onaccent:#121214; --hl:#4a2a82; --onhl:#f3effa;
   --tape:#ececef; --tapeink:#121214; --footer-bg:#2a292f; --footer-ink:#ececef; --chip:#121214;
   --step-navy:#ececef; --step-teal:#ececef; --step-end:#b597e6; --step-text:#121214; --step-end-text:#121214; --step-number:#6b4fa0;
-  --chart-in:#ececef; --chart-out:#8e8c96; --chart-stock:#4a4852; --chart-spend:#b597e6; color-scheme:dark}}
+  --chart-in:#ececef; --chart-out:#8e8c96; --chart-stock:#6e6c77; --chart-spend:#b597e6; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#121214; --panel:#1b1b1f; --surface:#1b1b1f; --ink:#ececef; --muted:#a3a1ab; --line:#ececef;
-  --grid:rgba(236,236,239,.2); --accent:#b597e6; --onaccent:#121214; --hl:#4a2a82; --onhl:#f3effa;
+  --grid:rgba(236,236,239,.11); --accent:#b597e6; --onaccent:#121214; --hl:#4a2a82; --onhl:#f3effa;
   --tape:#ececef; --tapeink:#121214; --footer-bg:#2a292f; --footer-ink:#ececef; --chip:#121214;
   --step-navy:#ececef; --step-teal:#ececef; --step-end:#b597e6; --step-text:#121214; --step-end-text:#121214; --step-number:#6b4fa0;
-  --chart-in:#ececef; --chart-out:#8e8c96; --chart-stock:#4a4852; --chart-spend:#b597e6; color-scheme:dark}
+  --chart-in:#ececef; --chart-out:#8e8c96; --chart-stock:#6e6c77; --chart-spend:#b597e6; color-scheme:dark}
 
 body{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6}
 .wrap{max-width:1200px;margin:0 auto;padding-inline:20px;padding-block:20px 48px}
@@ -79,7 +79,7 @@ h1 em{font-style:normal;background:var(--hl);color:var(--onhl);padding:0 .08em;b
 .method-steps li:nth-child(1){background:var(--step-teal);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%)}
 .method-steps li:nth-child(4),.method-steps li:nth-child(5){background:var(--step-teal);clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%)}
 .method-steps li:nth-child(6){background:var(--step-end);color:var(--step-end-text);clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%)}
-.method-steps span{display:block;font:600 10px var(--f-mono);color:var(--step-number);margin-bottom:3px}
+.method-steps span{display:block;font:600 11px var(--f-mono);color:var(--step-number);margin-bottom:3px}
 .method-steps li:nth-child(6) span{color:var(--step-end-text)}
 
 .hero-visuals{grid-column:span 4;display:grid;grid-template-rows:auto 1fr;min-width:0}
@@ -100,11 +100,7 @@ h1 em{font-style:normal;background:var(--hl);color:var(--onhl);padding:0 .08em;b
 .sw.sell-out{background:var(--chart-out)}
 .sw.inventory{height:10px;width:10px;background:var(--chart-stock);outline:1px solid var(--line)}
 .sw.marketing{height:10px;width:10px;background:var(--chart-spend)}
-.forecast .note{font:10px var(--f-mono);color:var(--muted);margin:6px 0 0}
-@media (prefers-reduced-motion:no-preference){
-  .draw{stroke-dasharray:600;stroke-dashoffset:0;animation:draw 1.6s ease-out both}
-  @keyframes draw{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}
-}
+.forecast .note{font:12px var(--f-mono);color:var(--muted);margin:6px 0 0}
 
 /* part header: H2 + rule + tape, like "Copied most this week —— by readers" */
 .part{display:flex;align-items:center;justify-content:space-between;gap:14px 18px;flex-wrap:wrap;padding-block:44px 14px}
@@ -164,7 +160,7 @@ p{margin:0 0 14px;max-width:64ch}
 .tool-groups h3{font:600 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
 
 .contact-list{display:grid;gap:0;margin-top:8px;border:2px solid var(--line)}
-.contact-list a,.contact-list div{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border-top:2px solid var(--line);text-decoration:none;color:var(--ink);font:900 24px/1.1 var(--f-display);text-transform:uppercase;background:var(--bg)}
+.contact-list a,.contact-list div{display:flex;flex-wrap:wrap;overflow-wrap:anywhere;justify-content:space-between;gap:16px;padding:14px 16px;border-top:2px solid var(--line);text-decoration:none;color:var(--ink);font:900 24px/1.1 var(--f-display);text-transform:uppercase;background:var(--bg)}
 .contact-list a:first-child{border-top:0}
 .contact-list span{font:600 12px var(--f-mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;align-self:center}
 .contact-list a:hover{background:var(--hl);color:var(--onhl)}
@@ -193,30 +189,37 @@ footer a.subtle:hover{background:none;color:inherit;border-bottom-color:currentC
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .facts span:nth-child(2){border-right:0}
   .facts span:nth-child(-n+2){border-bottom:2px solid var(--line)}
-  nav .links a:not(.keep){display:none}
+  nav{flex-direction:column}
+  .mark{border-right:0;border-bottom:2px solid var(--line);min-height:50px}
+  nav .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  nav .links a{justify-content:center;min-height:44px;padding:0 12px}
+  nav .links a:nth-child(odd){border-left:0}
+  nav .links a:nth-child(n+3){border-top:1px solid var(--line)}
   .mark .b{display:none}
 }
 @media (max-width:560px){
   .hero-visuals{grid-template-columns:1fr}
   .hero-brand{border-right:0;border-bottom:2px solid var(--line)}
   .method-steps li{font-size:11px;padding-inline:14px 12px}
+  .contact-list a,.contact-list div{font-size:20px;padding-inline:12px}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav>
+  <nav aria-label="Main">
     <a class="mark" href="index.html"><span class="i">B</span>ready Web Studios<span class="b">by Joanna Navarro</span></a>
     <div class="links">
       <a href="#professional">Professional</a><a href="#personal">Personal</a><a class="keep" href="projects.html">Projects</a><a href="#contact">Contact</a>
     </div>
   </nav>
 
+  <main>
   <header class="hero">
     <div>
       <div class="eyebrow">Web Catalog · Ordering System · Business and Data analytics · Commercial operations</div>
       <h1>Tools that<br>people can <em>rely on.</em></h1>
-      <p class="lede">I like to study process, systems and data not just for display and presentations, but use it as a tool for driving business and achieve its goal and vision.</p>
+      <p class="lede">I like to study process, systems and data not just for display and presentations, but as tools that drive a business toward its goals and vision.</p>
       <div class="method">
         <h2 id="method-title">Governing Principle: Scientific method</h2>
         <ol class="method-steps">
@@ -233,29 +236,29 @@ footer a.subtle:hover{background:none;color:inherit;border-bottom-color:currentC
       <figure class="hero-brand">
         <figcaption><span class="eyebrow">Brands I work with</span><a href="projects.html">All projects &rarr;</a></figcaption>
         <div class="logo-wall">
-          <a href="https://alwaysbready.me" target="_blank" rel="noopener noreferrer" aria-label="Always Bready (opens in a new tab)"><img src="Logo.jpeg" alt="Always Bready"></a>
-          <a href="https://www.polybelle.me" target="_blank" rel="noopener noreferrer" aria-label="Polybelle (opens in a new tab)"><img src="images/clients/polybelle.png" alt="Polybelle Events Hall &amp; Studio"></a>
-          <a href="https://arbabkebab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Arbab Kebab (opens in a new tab)"><img src="images/clients/arbab-kebab.jpg" alt="Arbab Kebab"></a>
-          <a href="https://febys.vercel.app/?preview=febys-preview" target="_blank" rel="noopener noreferrer" aria-label="Feby's (opens in a new tab)"><img src="images/clients/febys.png" alt="Feby's"></a>
-          <a href="https://reecemusic.com" target="_blank" rel="noopener noreferrer" aria-label="Reece Music (opens in a new tab)"><img src="images/clients/reece-music.jpg" alt="Reece Music"></a>
-          <a href="https://bigmotorsco.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Big Motors Co. (opens in a new tab)"><img src="images/clients/big-motors.png" alt="Big Motors Co."></a>
+          <a href="https://alwaysbready.me" target="_blank" rel="noopener noreferrer" aria-label="Always Bready (opens in a new tab)"><img src="images/clients/always-bready.webp" width="480" height="480" alt="Always Bready"></a>
+          <a href="https://www.polybelle.me" target="_blank" rel="noopener noreferrer" aria-label="Polybelle (opens in a new tab)"><img src="images/clients/polybelle.webp" width="480" height="86" alt="Polybelle Events Hall &amp; Studio"></a>
+          <a href="https://arbabkebab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Arbab Kebab (opens in a new tab)"><img src="images/clients/arbab-kebab.webp" width="400" height="400" alt="Arbab Kebab"></a>
+          <a href="https://febys.vercel.app/?preview=febys-preview" target="_blank" rel="noopener noreferrer" aria-label="Feby's (opens in a new tab)"><img src="images/clients/febys.webp" width="480" height="255" alt="Feby's"></a>
+          <a href="https://reecemusic.com" target="_blank" rel="noopener noreferrer" aria-label="Reece Music (opens in a new tab)"><img src="images/clients/reece-music.webp" width="320" height="320" alt="Reece Music"></a>
+          <a href="https://bigmotorsco.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Big Motors Co. (opens in a new tab)"><img src="images/clients/big-motors.png" width="175" height="102" alt="Big Motors Co."></a>
         </div>
       </figure>
-      <aside class="forecast" aria-label="Monthly sales and inventory chart">
-      <div class="hd"><span>Monthly Capacity Volume</span><span>Marketintg Spend ($k)</span></div>
+      <aside class="forecast" aria-label="Monthly volume and marketing spend chart">
+      <div class="hd"><span>Monthly volume (units)</span><span>Marketing spend ($k)</span></div>
       <svg viewBox="0 0 460 210" role="img" aria-labelledby="sales-chart-title sales-chart-desc">
         <title id="sales-chart-title">Sell-in, sell-out, inventory and marketing spend by month</title>
         <desc id="sales-chart-desc">Illustrative January to June data. Sell-in and sell-out are lines measured in units. Inventory and marketing spend are bars; spend uses the right axis in thousands of dollars.</desc>
         <g fill="none" stroke="var(--line)" stroke-width="1">
           <path d="M42 36H414M42 67H414M42 98H414M42 129H414M42 160H414"/>
         </g>
-        <g fill="var(--muted)" font-family="var(--f-mono)" font-size="10" text-anchor="end">
-          <text x="36" y="39">800</text><text x="36" y="70">600</text>
-          <text x="36" y="101">400</text><text x="36" y="132">200</text><text x="36" y="163">0</text>
+        <g fill="var(--muted)" font-family="var(--f-mono)" font-size="17" text-anchor="end">
+          <text x="36" y="42">800</text><text x="36" y="73">600</text>
+          <text x="36" y="104">400</text><text x="36" y="135">200</text><text x="36" y="166">0</text>
         </g>
-        <g fill="var(--chart-spend)" font-family="var(--f-mono)" font-size="10" text-anchor="start">
-          <text x="420" y="39">$80</text><text x="420" y="70">$60</text>
-          <text x="420" y="101">$40</text><text x="420" y="132">$20</text><text x="420" y="163">$0</text>
+        <g fill="var(--chart-spend)" font-family="var(--f-mono)" font-size="17" text-anchor="start">
+          <text x="420" y="42">$80</text><text x="420" y="73">$60</text>
+          <text x="420" y="104">$40</text><text x="420" y="135">$20</text><text x="420" y="166">$0</text>
         </g>
         <g fill="var(--chart-stock)">
           <rect x="52" y="104" width="10" height="56" rx="2"/><rect x="116" y="95" width="10" height="65" rx="2"/>
@@ -271,9 +274,9 @@ footer a.subtle:hover{background:none;color:inherit;border-bottom-color:currentC
         <path d="M63 84L127 75L191 70L255 66L319 53L383 52" fill="none" stroke="var(--chart-out)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         <g fill="var(--chart-in)"><circle cx="63" cy="76" r="3"/><circle cx="127" cy="64" r="3"/><circle cx="191" cy="82" r="3"/><circle cx="255" cy="48" r="3"/><circle cx="319" cy="61" r="3"/><circle cx="383" cy="42" r="3"/></g>
         <g fill="var(--chart-out)"><circle cx="63" cy="84" r="3"/><circle cx="127" cy="75" r="3"/><circle cx="191" cy="70" r="3"/><circle cx="255" cy="66" r="3"/><circle cx="319" cy="53" r="3"/><circle cx="383" cy="52" r="3"/></g>
-        <g fill="var(--muted)" font-family="var(--f-mono)" font-size="10" text-anchor="middle">
-          <text x="63" y="181">Jan</text><text x="127" y="181">Feb</text><text x="191" y="181">Mar</text>
-          <text x="255" y="181">Apr</text><text x="319" y="181">May</text><text x="383" y="181">Jun</text>
+        <g fill="var(--muted)" font-family="var(--f-mono)" font-size="17" text-anchor="middle">
+          <text x="63" y="188">Jan</text><text x="127" y="188">Feb</text><text x="191" y="188">Mar</text>
+          <text x="255" y="188">Apr</text><text x="319" y="188">May</text><text x="383" y="188">Jun</text>
         </g>
       </svg>
       <div class="legend"><span><i class="sw sell-in"></i>Sell-in</span><span><i class="sw sell-out"></i>Sell-out</span><span><i class="sw inventory"></i>Inventory</span><span><i class="sw marketing"></i>Marketing spend ($k)</span></div>
@@ -356,6 +359,10 @@ footer a.subtle:hover{background:none;color:inherit;border-bottom-color:currentC
     <div>
       <h2>Open to analytics, planning and commercial operations roles.</h2>
       <p>Based in Dubai and open to roles in the UAE and abroad, especially in FP&amp;A, S&amp;OP and demand planning, supply chain analytics, and business systems.</p>
+      <div class="contact-list">
+        <a href="mailto:breadywebstudios@gmail.com">breadywebstudios@gmail.com<span>Email</span></a>
+        <a href="https://wa.me/971564851757" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +971 56 485 1757 (opens in a new tab)">+971 56 485 1757<span>WhatsApp</span></a>
+      </div>
     </div>
   </section>
 
@@ -404,8 +411,9 @@ footer a.subtle:hover{background:none;color:inherit;border-bottom-color:currentC
     </div>
   </section>
   </div>
+  </main>
 
-  <footer><span>Joanna Navarro · Dubai, UAE</span><span>Built with data and <a class="subtle" href="stats/" rel="nofollow" aria-label="Site stats">flour</a> · <a class="subtle" href="pricing.html">Web design numbers</a></span></footer>
+  <footer><span>Joanna Navarro · Dubai, UAE</span><span>Built with data and <a class="subtle" href="stats/" rel="nofollow">flour</a> · <a class="subtle" href="pricing.html">Web design numbers</a></span></footer>
 </div>
 <script src="track.js" defer></script>
 </body>

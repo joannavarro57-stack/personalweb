@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Site Stats</title>
 <style>
-:root{--bg:#f4f4f2;--surface:#fcfcfb;--border:#e3e2de;--grid:#ecebe7;--text:#0b0b0b;--text2:#52514e;--muted:#8a8984;--series:#2a78d6;--area:rgba(42,120,214,.10)}
-@media (prefers-color-scheme:dark){:root{--bg:#111110;--surface:#1a1a19;--border:#2e2e2c;--grid:#262624;--text:#f0efec;--text2:#c3c2b7;--muted:#8d8c85;--series:#3987e5;--area:rgba(57,135,229,.16)}}
+:root{--bg:#f4f4f2;--surface:#fcfcfb;--border:#e3e2de;--grid:#ecebe7;--text:#0b0b0b;--text2:#52514e;--muted:#8a8984;--series:#2a78d6;--btn:#2a6fc9;--area:rgba(42,120,214,.10)}
+@media (prefers-color-scheme:dark){:root{--bg:#111110;--surface:#1a1a19;--border:#2e2e2c;--grid:#262624;--text:#f0efec;--text2:#c3c2b7;--muted:#8d8c85;--series:#3987e5;--btn:#2a6fc9;--area:rgba(57,135,229,.16)}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 main{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
@@ -16,7 +16,11 @@ h1{font-size:22px;margin:0 0 4px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
 select,input,button{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px 10px}
-button{cursor:pointer}button.primary{background:var(--series);border-color:var(--series);color:#fff}
+button{cursor:pointer}button.primary{background:var(--btn);border-color:var(--btn);color:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--series);outline-offset:2px}
+th button,td button{all:unset;cursor:pointer}
+th button:focus-visible,td button:focus-visible{outline:2px solid var(--series);outline-offset:2px;border-radius:2px}
+th[aria-sort] button::after{content:" 93";color:var(--muted)}th[aria-sort=ascending] button::after{content:" 91"}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:16px}
 .tile .k{color:var(--text2);font-size:13px}.tile .v{font-size:28px;font-weight:650;margin-top:2px}
 .chart{position:relative;margin-bottom:16px}
@@ -27,7 +31,7 @@ svg text{fill:var(--muted);font-size:11px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--grid);white-space:nowrap}
 th:first-child,td:first-child{text-align:left}
-th{color:var(--text2);font-weight:600;cursor:pointer;user-select:none}
+th{color:var(--text2);font-weight:600;user-select:none}
 tr.sel td{background:var(--area)}
 tbody tr{cursor:pointer}
 #login{max-width:360px;margin:12vh auto}
@@ -45,7 +49,7 @@ tbody tr{cursor:pointer}
       <label>Email<input id="em" type="email" required autocomplete="username"></label>
       <label>Password<input id="pw" type="password" required autocomplete="current-password"></label>
       <button class="primary" type="submit">Sign in</button>
-      <p class="err" id="lerr"></p>
+      <p class="err" id="lerr" role="alert"></p>
     </form>
   </section>
 
@@ -53,8 +57,8 @@ tbody tr{cursor:pointer}
     <h1>Visitors across your websites</h1>
     <p class="sub">Time counts only while the page is open and on screen.</p>
     <div class="row">
-      <select id="range"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last 12 months</option></select>
-      <select id="site"><option value="">All sites</option></select>
+      <select id="range" aria-label="Date range"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last 12 months</option></select>
+      <select id="site" aria-label="Site"><option value="">All sites</option></select>
       <span style="flex:1"></span>
       <button id="out">Sign out</button>
     </div>
@@ -67,13 +71,13 @@ tbody tr{cursor:pointer}
     <div class="card chart"><h2 id="ctitle">Visitors per day, all sites</h2><div id="plot"></div><div class="tip" id="tip"></div></div>
     <div class="card tbl"><h2>By site</h2>
       <table><thead><tr>
-        <th data-k="site">Site</th><th data-k="visitors">Visitors</th><th data-k="views">Views</th>
-        <th data-k="avg_time_sec">Avg time on page</th><th data-k="avg_session_sec">Avg visit</th><th data-k="last_visit">Last visit</th>
+        <th data-k="site"><button type="button">Site</button></th><th data-k="visitors"><button type="button">Visitors</button></th><th data-k="views"><button type="button">Views</button></th>
+        <th data-k="avg_time_sec"><button type="button">Avg time on page</button></th><th data-k="avg_session_sec"><button type="button">Avg visit</button></th><th data-k="last_visit"><button type="button">Last visit</button></th>
       </tr></thead><tbody id="rows"></tbody></table>
     </div>
   </section>
 </main>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" integrity="sha384-GFr3yTh5lJznCbZfpTtXnwboFsxqtTQoeTZCRHhE0579KrRmlCzen5AA8ohaB5ug" crossorigin="anonymous"></script>
 <script>
 const SUPABASE_URL = "https://ntohdxudxfggsmhxhvho.supabase.co";
 const SUPABASE_KEY = "sb_publishable_81P5_TSD4SuHALFDM4Ao-w_W7C5UkuI";
@@ -124,10 +128,11 @@ function render(){
 
   const rows = [...stats].sort((x,y)=>{ let a=x[sortKey], b=y[sortKey]; if(sortKey!=="site"&&sortKey!=="last_visit"){a=+a;b=+b;} return (a>b?1:a<b?-1:0)*sortDir; });
   $("rows").innerHTML = rows.length ? rows.map(s => `<tr data-s="${esc(s.site)}" class="${s.site===site?"sel":""}">
-    <td>${esc(s.site)}</td><td>${fmtN(s.visitors)}</td><td>${fmtN(s.views)}</td>
+    <td><button type="button" aria-pressed="${s.site===site}">${esc(s.site)}</button></td><td>${fmtN(s.visitors)}</td><td>${fmtN(s.views)}</td>
     <td>${fmtT(s.avg_time_sec)}</td><td>${fmtT(s.avg_session_sec)}</td><td>${ago(s.last_visit)}</td></tr>`).join("")
     : `<tr><td colspan="6" style="text-align:left;color:var(--text2)">No visits yet in this period.</td></tr>`;
-  document.querySelectorAll("#rows tr[data-s]").forEach(tr => tr.onclick = () => { $("site").value = $("site").value===tr.dataset.s ? "" : tr.dataset.s; render(); });
+  document.querySelectorAll("#rows tr[data-s]").forEach(tr => tr.onclick = () => { $("site").value = $("site").value===tr.dataset.s ? "" : tr.dataset.s; render(); tr.ownerDocument.querySelector(`#rows tr[data-s="${CSS.escape(tr.dataset.s)}"] button`)?.focus(); });
+  document.querySelectorAll("th[data-k]").forEach(th => { if (th.dataset.k === sortKey) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort"); });
 
   $("ctitle").textContent = "Visitors per day, " + (site || "all sites");
   const days = +$("range").value, byDay = new Map();
@@ -137,7 +142,7 @@ function render(){
   drawLine(pts);
 }
 
-document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey===k ? -sortDir : (k==="site"?1:-1); sortKey = k; render(); });
+document.querySelectorAll("th[data-k] button").forEach(b => b.onclick = () => { const k = b.parentElement.dataset.k; sortDir = sortKey===k ? -sortDir : (k==="site"?1:-1); sortKey = k; render(); });
 
 function drawLine(pts){
   const el = $("plot"), W = el.clientWidth || 600, H = 220, m = {l:36,r:10,t:10,b:24};
