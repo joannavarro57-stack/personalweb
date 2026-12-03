@@ -50,9 +50,10 @@ h1 em,h1 mark{font-style:normal;background:var(--hl);color:var(--onhl);padding:0
 .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 /* logo tiles stay light in dark mode so client logos keep their own backgrounds */
 .project-card{min-height:220px;display:grid;place-items:center;padding:24px;background:#fafafa;border:2px solid var(--line);color:#16151a;text-decoration:none}
-a.project-card{transition:transform .15s,box-shadow .15s}
-a.project-card:hover,a.project-card:focus-visible{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--shadow),6px 6px 0 2px var(--line)}
-.project-card img{display:block;width:min(100%,180px);height:auto;aspect-ratio:1;object-fit:contain}
+a.project-card{transition:transform .15s,box-shadow .15s,background-color .15s}
+a.project-card:hover,a.project-card:focus-visible{background:var(--accent);transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--shadow),6px 6px 0 2px var(--line)}
+.project-card img{display:block;width:min(100%,180px);height:auto;aspect-ratio:1;object-fit:contain;filter:grayscale(1) contrast(1.25) brightness(1.05);mix-blend-mode:multiply}
+.project-card img[src*="polybelle"]{filter:grayscale(1) brightness(.75) contrast(3)}
 .project-card img.wide{width:min(100%,220px);aspect-ratio:2/1}
 .project-card img.logo-wide{width:min(100%,240px);aspect-ratio:auto;height:auto}
 .sitefoot{margin-top:32px}
