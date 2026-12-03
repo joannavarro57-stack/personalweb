@@ -20,6 +20,33 @@
         ],
         "createdAt": "2026-12-01T11:28:30.487Z",
         "reason": "user confirmed: keep the scrolling ticker (2026-12-01)"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "cv/index.html"
+        ],
+        "createdAt": "2026-12-03T07:33:50.608Z",
+        "reason": "Claude: print CV sized in pt/mm (h1 40pt, h3 15pt, body 10.5pt); detector read every role as 16px, rendered PDF shows clear steps"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "cv/index.html"
+        ],
+        "createdAt": "2026-12-03T07:33:50.946Z",
+        "reason": "Claude: .item has 3mm (~11px) padding above a 1px divider rule; detector does not resolve mm units, rendered PDF shows the gap"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T07:46:45.155Z",
+        "reason": "user confirmed: wants the floating CV tab glowing (2026-12-03)"
       }
     ]
   }

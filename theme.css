@@ -1,0 +1,23 @@
+/* Shared theme for index, projects and pricing: electric blue on grid paper.
+   Change colours here once; every page picks them up. */
+:root{
+  --bg:#efeff1; --panel:#fafafa; --tile:#fafafa;
+  --ink:#0000ff; --muted:#4747ff; --head:#0000ff; --line:#0000ff; --grid:rgba(0,170,60,.22);
+  --accent:#0000ff; --onaccent:#ffffff; --hl:#0000ff; --onhl:#ffffff;
+  --tape:#0000ff; --tapeink:#ffffff; --foot:#0000ff; --onfoot:#ffffff; --shadow:#b3baff;
+  --step:#0000ff; --step-end:#00008b; --step-text:#ffffff; --step-end-text:#ffffff; --step-number:#d6dbff;
+  --chart-in:#16151a; --chart-out:#76747f; --chart-stock:#8f8d98; --chart-spend:#0000ff;
+  --f-display:"Big Shoulders Display", Impact, "Arial Narrow", sans-serif;
+  --f-body:"Overpass", "Helvetica Neue", Arial, sans-serif;
+  --f-mono:"Overpass Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121214; --panel:#1b1b1f;
+  --ink:#a8b0ff; --muted:#7380ff; --head:#6675ff; --line:#4f5fff; --grid:rgba(0,220,90,.18);
+  --accent:#4f5fff; --hl:#4f5fff;
+  --tape:#4f5fff; --foot:#4f5fff; --shadow:#2a3399;
+  --step:#4f5fff; --step-end:#1e2bb8; --step-number:#ffffff;
+  --chart-in:#ececef; --chart-out:#8e8c96; --chart-stock:#6e6c77; --chart-spend:#4f5fff;
+  color-scheme:dark}}
+
+body{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6}
