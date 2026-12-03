@@ -5,45 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joanna Navarro | CV</title>
 <meta name="description" content="CV of Joanna Navarro, data analytics and commercial operations professional in Dubai.">
-<meta name="theme-color" content="#0000ff">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%230000ff'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%23ffffff'%3EJN%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap">
+<meta name="theme-color" content="#ffd24a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23ffd24a'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='900' font-size='26' text-anchor='middle' fill='%231c1424'%3EJN%3C/text%3E%3C/svg%3E">
 <style>
-/* One A4 page. Paper is always white with electric-blue ink, in screen and print. */
+@font-face{font-family:"Gabarito";font-weight:400 900;font-display:swap;src:url("../assets/fonts/gabarito-latin.woff2") format("woff2")}
+@font-face{font-family:"Figtree";font-weight:300 900;font-display:swap;src:url("../assets/fonts/figtree-latin.woff2") format("woff2")}
+/* One A4 page. White paper, near-black ink, candy accents; same in screen and print. */
 @page{size:A4;margin:0}
 *,*::before,*::after{box-sizing:border-box}
-:root{--ink:#0000ff;--soft:#4747ff;--rule:#0000ff;--paper:#ffffff;
-  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
-  --body:"Overpass","Helvetica Neue",Arial,sans-serif;
-  --mono:"Overpass Mono",ui-monospace,Menlo,Consolas,monospace}
-html{background:#e9e9ee}
+:root{--ink:#1c1424;--soft:#4a3f56;--rule:#1c1424;--paper:#ffffff;--yellow:#ffd24a;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;
+  --display:"Gabarito","Figtree",system-ui,sans-serif;
+  --body:"Figtree",system-ui,"Segoe UI",sans-serif;
+  --mono:var(--body)}
+html{background:#fff6d6}
 body{margin:0;color:var(--ink);font:10.5pt/1.45 var(--body);-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.sheet{width:210mm;min-height:297mm;margin:24px auto;background:var(--paper);padding:16mm 16mm 14mm;display:grid;grid-template-rows:auto auto 1fr auto;gap:6mm;box-shadow:0 6px 24px rgba(0,0,40,.12)}
-@media print{html{background:none}.sheet{margin:0;box-shadow:none;height:297mm;overflow:hidden}}
-@media screen and (max-width:820px){.sheet{width:auto;min-height:0;margin:0;padding:24px 20px}}
-header{display:grid;grid-template-columns:1fr auto;gap:4mm 8mm;align-items:end;border-bottom:2px solid var(--rule);padding-bottom:5mm}
-h1{font:900 40pt/.9 var(--display);text-transform:uppercase;margin:0;letter-spacing:-.005em}
-.role{font:600 9pt var(--mono);text-transform:uppercase;letter-spacing:.1em;margin-top:2.5mm}
-.contact{list-style:none;margin:0;padding:0;font:9pt/1.6 var(--mono);text-align:right}
+.sheet{width:210mm;min-height:297mm;margin:24px auto;background:var(--paper);padding:16mm 16mm 14mm;display:grid;grid-template-rows:auto auto 1fr auto;gap:6mm;box-shadow:0 10px 30px rgba(28,20,36,.12);border-radius:6mm}
+@media print{html{background:none}.sheet{margin:0;box-shadow:none;border-radius:0;height:297mm;overflow:hidden}}
+@media screen and (max-width:820px){.sheet{width:auto;min-height:0;margin:0;padding:24px 20px;border-radius:0}}
+header{display:grid;grid-template-columns:1fr auto;gap:4mm 8mm;align-items:end;background:var(--yellow);border-radius:5mm;padding:6mm 7mm}
+h1{font:900 40pt/.9 var(--display);margin:0;letter-spacing:-.035em}
+.role{font:700 10pt var(--body);margin-top:2.5mm}
+.contact{list-style:none;margin:0;padding:0;font:600 9.5pt/1.6 var(--body);text-align:right}
 .contact a{color:inherit;text-decoration:none}
 .lede{margin:0;font-size:11pt;max-width:62ch}
 .cols{display:grid;grid-template-columns:1.55fr 1fr;gap:9mm}
 section{display:grid;gap:3mm;align-content:start}
-h2{margin:0;display:inline-block;justify-self:start;background:var(--ink);color:#fff;font:600 8pt/1.5 var(--mono);text-transform:uppercase;letter-spacing:.13em;padding:1px 7px 0}
-.item{display:grid;gap:1mm;padding-bottom:3mm;border-bottom:1px solid rgba(0,0,255,.3)}
+h2{margin:0;display:inline-block;justify-self:start;background:var(--pink);color:var(--ink);font:800 9pt/1.4 var(--body);padding:1mm 3.2mm;border-radius:99px}
+.item{display:grid;gap:1mm;padding-bottom:3mm;border-bottom:1px solid rgba(28,20,36,.18)}
 .item:last-child{border-bottom:0;padding-bottom:0}
-h3{margin:0;font:900 15pt/1 var(--display);text-transform:uppercase}
-.meta{font:600 8pt var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--soft)}
+h3{margin:0;font:900 15pt/1.02 var(--display);letter-spacing:-.02em}
+.meta{font:700 9pt var(--body);color:var(--soft)}
 p{margin:0}
 .item p{color:var(--soft)}
-.stack{font:8.5pt var(--mono);text-transform:uppercase;letter-spacing:.05em}
+.stack{font:800 9pt var(--body)}
 .tags{display:flex;flex-wrap:wrap;gap:1.6mm;margin:0;padding:0;list-style:none}
-.tags li{font:600 8.5pt var(--mono);border:1.5px solid var(--rule);padding:.6mm 2mm}
-.sub{font:600 8pt var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:1mm 0 -1mm}
-footer{margin-top:auto;border-top:2px solid var(--rule);padding-top:3mm;display:flex;justify-content:space-between;gap:4mm;font:600 8pt var(--mono);text-transform:uppercase;letter-spacing:.08em}
-.back{display:block;width:210mm;margin:0 auto 24px;font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink)}
+.tags li{font:700 9pt var(--body);background:var(--lilac-2);border-radius:99px;padding:.7mm 2.6mm}
+.sub{font:700 9pt var(--body);color:var(--soft);margin:1mm 0 -1mm}
+footer{margin-top:auto;border-top:2px solid var(--rule);padding-top:3mm;display:flex;justify-content:space-between;gap:4mm;font:700 9pt var(--body)}
+.back{display:block;width:210mm;margin:0 auto 24px;font:800 15px var(--body);color:var(--ink)}
 @media print{.back{display:none}}
 @media screen and (max-width:820px){.cols,header{grid-template-columns:1fr}.contact{text-align:left}.back{width:auto;margin:16px 20px}}
 </style>
