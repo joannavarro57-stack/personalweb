@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T09:27:09+00:00",
+  "title": "Design System: Joanna Navarro / Bready Web Studios",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Aubergine Ink",
+        "canonical": "#1c1424",
+        "oklch": "oklch(20.9% 0.033 306.7)",
+        "tonalRamp": [
+          "#0c0a0f",
+          "#28232d",
+          "#463e4e",
+          "#665d70",
+          "#877e92",
+          "#aaa0b6",
+          "#cec5d8",
+          "#f2ebf9"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Smoke Plum",
+        "canonical": "#4a3f56",
+        "oklch": "oklch(38.8% 0.041 306.3)",
+        "tonalRamp": [
+          "#0d0a10",
+          "#28222f",
+          "#473d51",
+          "#675b74",
+          "#887c96",
+          "#ab9fba",
+          "#cfc4db",
+          "#f2ebfb"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "#fff6d6",
+        "oklch": "oklch(97.2% 0.043 94.1)",
+        "tonalRamp": [
+          "#0d0b05",
+          "#292516",
+          "#48422b",
+          "#696145",
+          "#8b8265",
+          "#aea587",
+          "#d1c9af",
+          "#f4efdc"
+        ]
+      },
+      "yellow": {
+        "role": "primary",
+        "displayName": "Sunflower Yellow",
+        "canonical": "#ffd24a",
+        "oklch": "oklch(88.0% 0.155 90.1)",
+        "tonalRamp": [
+          "#140900",
+          "#372000",
+          "#5e3a00",
+          "#835900",
+          "#a67b00",
+          "#cb9f00",
+          "#eac55a",
+          "#ffeda8"
+        ]
+      },
+      "yellow-2": {
+        "role": "primary",
+        "displayName": "Butter",
+        "canonical": "#faed8f",
+        "oklch": "oklch(93.6% 0.116 101.5)",
+        "tonalRamp": [
+          "#0f0b00",
+          "#2d2500",
+          "#4e4200",
+          "#706200",
+          "#91841f",
+          "#b4a749",
+          "#d6cc7f",
+          "#f8f1bc"
+        ]
+      },
+      "pink": {
+        "role": "secondary",
+        "displayName": "Hot Pink",
+        "canonical": "#fd48f2",
+        "oklch": "oklch(72.0% 0.275 330.7)",
+        "tonalRamp": [
+          "#1e001d",
+          "#4c0049",
+          "#7f007b",
+          "#ad00a6",
+          "#d501cc",
+          "#fe49f3",
+          "#ff86ff",
+          "#ffc5ff"
+        ]
+      },
+      "pink-2": {
+        "role": "secondary",
+        "displayName": "Pink Blush",
+        "canonical": "#ffdbfd",
+        "oklch": "oklch(93.1% 0.059 327.8)",
+        "tonalRamp": [
+          "#100810",
+          "#2f1f2e",
+          "#513850",
+          "#745573",
+          "#967695",
+          "#ba98b8",
+          "#dcbeda",
+          "#fce7fb"
+        ]
+      },
+      "pink-ink": {
+        "role": "secondary",
+        "displayName": "Magenta Ink",
+        "canonical": "#b0139f",
+        "oklch": "oklch(52.6% 0.226 333.8)",
+        "tonalRamp": [
+          "#1c0018",
+          "#480040",
+          "#78006c",
+          "#a50094",
+          "#cc39b9",
+          "#f461df",
+          "#ff95fd",
+          "#ffcdff"
+        ]
+      },
+      "aqua": {
+        "role": "tertiary",
+        "displayName": "Aqua",
+        "canonical": "#1ce8ed",
+        "oklch": "oklch(84.6% 0.141 197.7)",
+        "tonalRamp": [
+          "#001112",
+          "#003034",
+          "#005359",
+          "#00777d",
+          "#009aa0",
+          "#00bfc4",
+          "#53e1e5",
+          "#abffff"
+        ]
+      },
+      "aqua-2": {
+        "role": "tertiary",
+        "displayName": "Pool",
+        "canonical": "#a6f6f8",
+        "oklch": "oklch(92.2% 0.078 197.9)",
+        "tonalRamp": [
+          "#000f0f",
+          "#002c2d",
+          "#004d4f",
+          "#166f71",
+          "#409193",
+          "#65b4b7",
+          "#95d7d9",
+          "#ccf9f9"
+        ]
+      },
+      "aqua-ink": {
+        "role": "tertiary",
+        "displayName": "Deep Teal",
+        "canonical": "#077a7e",
+        "oklch": "oklch(52.7% 0.088 198.9)",
+        "tonalRamp": [
+          "#000f10",
+          "#002d2f",
+          "#004e51",
+          "#007074",
+          "#319296",
+          "#59b6ba",
+          "#8dd9db",
+          "#c7fafb"
+        ]
+      },
+      "lilac": {
+        "role": "tertiary",
+        "displayName": "Lilac",
+        "canonical": "#9586b7",
+        "oklch": "oklch(65.1% 0.074 298.4)",
+        "tonalRamp": [
+          "#0d0915",
+          "#282038",
+          "#463a60",
+          "#665886",
+          "#8879a9",
+          "#ab9bce",
+          "#cec1ed",
+          "#f2e9ff"
+        ]
+      },
+      "lilac-2": {
+        "role": "tertiary",
+        "displayName": "Lavender Mist",
+        "canonical": "#e6dff7",
+        "oklch": "oklch(91.6% 0.033 299.1)",
+        "tonalRamp": [
+          "#0c0a0f",
+          "#26232e",
+          "#443f50",
+          "#645d72",
+          "#857e94",
+          "#a8a1b7",
+          "#cbc5d9",
+          "#f0ecfa"
+        ]
+      },
+      "lilac-ink": {
+        "role": "tertiary",
+        "displayName": "Plum Ink",
+        "canonical": "#5b4a8c",
+        "oklch": "oklch(45.8% 0.105 293.7)",
+        "tonalRamp": [
+          "#0c0819",
+          "#271e41",
+          "#45366e",
+          "#655497",
+          "#8675bb",
+          "#a898e1",
+          "#cbbeff",
+          "#f0e7ff"
+        ]
+      }
+    },
+    "blobTints": {
+      "yellow": "#faed8f",
+      "pink": "#ff8af6",
+      "pink-soft": "#ffc4fc",
+      "aqua": "#c9fbfc",
+      "lilac": "#d6cbf3"
+    },
+    "slabEdges": {
+      "browser": "#7d6ca8",
+      "chart": "#12bcc1",
+      "cv-page": "#e9e4f0"
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page hero headlines; words rise once on load."
+      },
+      "display-part": {
+        "displayName": "Display Part",
+        "purpose": "The Professional and Personal part titles above the ticker tapes."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads; toolkit stack words."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel, about, book and employer headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 34ch ledes to 60ch paragraphs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Pills, chips, buttons, legends; never uppercase."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Rotated Caveat asides beside content."
+      }
+    },
+    "fonts": [
+      {
+        "family": "Gabarito",
+        "weights": "400 900",
+        "files": [
+          "assets/fonts/gabarito-latin.woff2",
+          "assets/fonts/gabarito-latin-ext.woff2"
+        ],
+        "preload": true
+      },
+      {
+        "family": "Figtree",
+        "weights": "300 900",
+        "files": [
+          "assets/fonts/figtree-latin.woff2",
+          "assets/fonts/figtree-latin-ext.woff2"
+        ],
+        "preload": true
+      },
+      {
+        "family": "Caveat",
+        "weights": "600",
+        "files": [
+          "assets/fonts/caveat-600-latin.woff2",
+          "assets/fonts/caveat-600-latin-ext.woff2"
+        ],
+        "preload": false
+      }
+    ],
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 6px 18px rgba(28,20,36,.10)",
+        "purpose": "Logo and nav pills floating over the page."
+      },
+      {
+        "name": "rest",
+        "value": "0 10px 24px rgba(28,20,36,.08)",
+        "purpose": "Tilted cards at rest (books: 0 14px 30px rgba(28,20,36,.10))."
+      },
+      {
+        "name": "lifted",
+        "value": "0 26px 40px rgba(28,20,36,.16)",
+        "purpose": "Cards and books on hover with rotate(0) and a rise."
+      },
+      {
+        "name": "tinted-pink",
+        "value": "0 24px 44px rgba(176,19,159,.22)",
+        "purpose": "Featured pricing package on pink."
+      },
+      {
+        "name": "tinted-lilac",
+        "value": "0 18px 40px rgba(91,74,140,.14)",
+        "purpose": "Paper receipt on the lilac add-ons panel."
+      },
+      {
+        "name": "cv-glow",
+        "value": "drop-shadow(0 0 8px rgba(253,72,242,.75)) drop-shadow(0 0 22px rgba(253,72,242,.5))",
+        "purpose": "CV tab only; pulses to 12px/34px over 2.6s."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Every hover lift, tilt-settle, arrow nudge and drawer entry."
+      },
+      {
+        "name": "word-rise",
+        "value": "1.1s ease-out, stagger 70ms + 120ms, from translateY(110%) rotate(4deg)",
+        "purpose": "Hero headline words rise once on load."
+      },
+      {
+        "name": "scroll-scrub",
+        "value": "lerp 0.085 per frame toward section progress; data-base / data-turn / data-x / data-y",
+        "purpose": "3D slabs and toolkit words turn and drift as their section passes."
+      },
+      {
+        "name": "idle-bob",
+        "value": "7px sine, about 8s period, per-item phase",
+        "purpose": "Hero slabs float gently."
+      },
+      {
+        "name": "ticker",
+        "value": "40s linear infinite, pause on hover",
+        "purpose": "Ticker tapes."
+      },
+      {
+        "name": "card-settle",
+        "value": ".45s ease-out (books .5s, stickers .4s)",
+        "purpose": "Tilted objects straighten and lift on hover."
+      },
+      {
+        "name": "drawer-in",
+        "value": ".5s ease-out from translateX(100%); backdrop fade .35s",
+        "purpose": "CV drawer entry."
+      },
+      {
+        "name": "printer-feed",
+        "value": "grid-template-rows 2.4s steps(16,end); LED blink .3s steps(2)",
+        "purpose": "CV sheet feeding out of the printer after Print is pressed."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "rest pose",
+        "purpose": "Slabs render at mid-pass pose once; ticker becomes static text; no rise, glow, blink or transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-sm",
+        "value": "480px"
+      },
+      {
+        "name": "phone",
+        "value": "620px"
+      },
+      {
+        "name": "tablet-nav",
+        "value": "860px"
+      },
+      {
+        "name": "stack",
+        "value": "1000px"
+      },
+      {
+        "name": "wide",
+        "value": "1100px"
+      }
+    ],
+    "colorScheme": "light only",
+    "rasterProvenance": [
+      {
+        "path": "images/printer.webp",
+        "source": "Photo supplied by the owner (user)."
+      },
+      {
+        "path": "images/clients/*",
+        "source": "Client logos supplied by the owner."
+      },
+      {
+        "path": "cv/cv-preview.webp",
+        "source": "Rendered from cv/index.html with headless Chrome; re-render when the CV changes."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Pill Button with Arrow Cap",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary call to action: a pink pill plus a separate arrow cap; both fill ink on hover.",
+      "html": "<a class=\"ds-btn\" href=\"#\"><span>Work with me</span><span class=\"ds-cap\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></span></a>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-btn{display:inline-flex;align-items:stretch;gap:3px;text-decoration:none;color:var(--ink);font:700 16px/1 var(--f-body)} .ds-btn>span:first-child{display:flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px 10px 10px 999px;background:var(--pink);transition:background .2s} .ds-cap{display:grid;place-items:center;width:48px;border-radius:10px 999px 999px 10px;background:var(--pink);transition:background .2s} .ds-cap svg{transition:transform .35s var(--ease-out)} .ds-btn:hover>span{background:var(--ink);color:var(--paper)} .ds-btn:hover .ds-cap svg{transform:translateX(3px)} .ds-btn:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:999px}"
+    },
+    {
+      "name": "White Pill Button",
+      "kind": "button",
+      "refersTo": "button-white",
+      "description": "The same split pill on paper, for loud fields such as hot pink.",
+      "html": "<div class=\"ds-pinkbg\"><a class=\"ds-btn-w\" href=\"#\"><span>See projects</span><span class=\"ds-cap-w\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></span></a></div>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-pinkbg{background:var(--pink);padding:24px;border-radius:32px} .ds-btn-w{display:inline-flex;gap:3px;text-decoration:none;color:var(--ink);font:700 16px/1 var(--f-body)} .ds-btn-w>span:first-child{display:flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px 10px 10px 999px;background:var(--paper);transition:background .2s} .ds-cap-w{display:grid;place-items:center;width:48px;border-radius:10px 999px 999px 10px;background:var(--paper);transition:background .2s} .ds-btn-w:hover>span{background:var(--ink);color:var(--paper)} .ds-btn-w:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:999px}"
+    },
+    {
+      "name": "Pill Navigation",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Floating paper logo pill and paper nav pills with a soft float shadow; current page is ink.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-logo\" href=\"#\">Bready Web Studios <b>by Joanna Navarro</b></a><ul><li><a href=\"#\" aria-current=\"page\">Home</a></li><li><a href=\"#\">Projects</a></li></ul></nav>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px;background:var(--yellow);border-radius:24px} .ds-nav ul{display:flex;gap:6px;margin:0;padding:0;list-style:none} .ds-logo{display:inline-flex;align-items:baseline;gap:6px;padding:8px 16px 9px;border-radius:999px;background:var(--paper);color:var(--ink);text-decoration:none;font:900 21px/1 var(--f-display);letter-spacing:-.03em;box-shadow:0 6px 18px rgba(28,20,36,.10)} .ds-logo b{font:600 22px/1 var(--f-note);color:var(--lilac-ink)} .ds-nav ul a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--paper);color:var(--ink);text-decoration:none;font:700 15px/1 var(--f-body);box-shadow:0 6px 18px rgba(28,20,36,.10);transition:background .2s,transform .3s var(--ease-out)} .ds-nav ul a:hover{background:var(--yellow-2);transform:translateY(-2px)} .ds-nav ul a[aria-current=page]{background:var(--ink);color:var(--paper)} .ds-nav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Paper pill label on a candy field: focus areas, tags, units.",
+      "html": "<ul class=\"ds-chips\"><li>FP&amp;A</li><li>S&amp;OP planning</li><li>KPI reporting</li></ul>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:20px;list-style:none;background:var(--yellow);border-radius:28px} .ds-chips li{padding:6px 14px 7px;border-radius:999px;background:var(--paper);color:var(--ink);font:700 14.5px/1.2 var(--f-body)}"
+    },
+    {
+      "name": "Tilted Client Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Colour-cycled card resting at a slight tilt; straightens and lifts on hover.",
+      "html": "<a class=\"ds-card\" href=\"#\"><span class=\"ds-tile\"></span><b>Always Bready</b><small>alwaysbready.com</small></a>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-card{display:grid;gap:12px;width:250px;padding:14px 14px 20px;border-radius:26px;background:var(--yellow);color:var(--ink);text-decoration:none;transform:rotate(-3deg);box-shadow:0 10px 24px rgba(28,20,36,.08);transition:transform .45s var(--ease-out),box-shadow .45s var(--ease-out)} .ds-card:hover,.ds-card:focus-visible{transform:rotate(0) translateY(-8px);box-shadow:0 26px 40px rgba(28,20,36,.16)} .ds-card:focus-visible{outline:3px solid var(--ink);outline-offset:3px} .ds-tile{display:block;aspect-ratio:1;border-radius:18px;background:var(--paper)} .ds-card b{font:900 26px/1 var(--f-display);letter-spacing:-.02em;padding-inline:4px} .ds-card small{font:600 14px/1.2 var(--f-body);color:var(--ink-2);padding-inline:4px}"
+    },
+    {
+      "name": "Colour Panel with Blob",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "A candy field with an xl radius and a same-hue lighter wavy blob behind the content.",
+      "html": "<section class=\"ds-panel\"><svg class=\"ds-blob\" viewBox=\"0 0 1200 800\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 520c160-80 300 60 500 10 210-54 300-220 520-190 90 14 140 60 180 100V800H0z\"/></svg><p class=\"ds-note\">real clients, live sites</p><h2>Say hi.</h2></section>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-panel{position:relative;isolation:isolate;overflow:hidden;border-radius:clamp(32px,5vw,64px);padding:clamp(28px,5vw,72px);background:var(--yellow);color:var(--ink)} .ds-blob{position:absolute;inset:0;z-index:-1;width:100%;height:100%;fill:var(--yellow-2)} .ds-panel h2{margin:0;font:900 clamp(44px,6.4vw,96px)/.95 var(--f-display);letter-spacing:-.025em} .ds-note{margin:0 0 12px;font:600 26px/1.05 var(--f-note);color:var(--ink);transform:rotate(-5deg);transform-origin:0 50%}"
+    },
+    {
+      "name": "Contact Row",
+      "kind": "custom",
+      "refersTo": "contact-row",
+      "description": "A big paper pill reading as one display line with a tag chip; fills ink and slides on hover.",
+      "html": "<a class=\"ds-row\" href=\"#\">breadywebstudios@gmail.com<span>Email</span></a>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-row{display:flex;justify-content:space-between;align-items:center;gap:6px 16px;flex-wrap:wrap;padding:18px 28px;border-radius:999px;background:var(--paper);color:var(--ink);text-decoration:none;font:900 clamp(22px,3vw,40px)/1.05 var(--f-display);letter-spacing:-.025em;transition:background .25s,color .25s,transform .4s var(--ease-out)} .ds-row span{font:700 15px/1 var(--f-body);letter-spacing:0;padding:7px 12px;border-radius:999px;background:var(--aqua-2)} .ds-row:hover{background:var(--ink);color:var(--yellow);transform:translateX(6px)} .ds-row:hover span{background:var(--yellow);color:var(--ink)} .ds-row:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Ticker Tape",
+      "kind": "custom",
+      "refersTo": "ticker",
+      "description": "Tilted full-bleed pink or yellow band with a repeated sentence; must stay.",
+      "html": "<div class=\"ds-tape\"><div class=\"ds-track\"><span>Corporate experience, projects and skills.</span><span>Corporate experience, projects and skills.</span><span>Corporate experience, projects and skills.</span><span>Corporate experience, projects and skills.</span></div></div>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-tape{overflow:hidden;padding:14px 0;background:var(--pink);color:var(--ink);transform:rotate(-2deg);font:800 26px/1.2 var(--f-display);letter-spacing:-.01em} .ds-track{display:flex;width:max-content;animation:ds-tick 40s linear infinite} .ds-tape:hover .ds-track{animation-play-state:paused} .ds-track span{display:flex;align-items:center;white-space:nowrap} .ds-track span::after{content:\"\";width:16px;height:16px;border-radius:50%;background:var(--ink);margin-inline:28px} @keyframes ds-tick{to{transform:translateX(-50%)}} @media (prefers-reduced-motion:reduce){.ds-track{animation:none;flex-wrap:wrap}}"
+    },
+    {
+      "name": "Handwritten Note",
+      "kind": "custom",
+      "refersTo": "note",
+      "description": "Caveat aside commenting on nearby content; plum ink on white, ink on colour.",
+      "html": "<p class=\"ds-hand\">12 years, two companies</p>",
+      "css": ":host{--paper:#ffffff;--ink:#1c1424;--ink-2:#4a3f56;--yellow:#ffd24a;--yellow-2:#faed8f;--pink:#fd48f2;--pink-2:#ffdbfd;--aqua-2:#a6f6f8;--lilac-2:#e6dff7;--lilac-ink:#5b4a8c;--ease-out:cubic-bezier(.16,1,.3,1);--f-display:\"Gabarito\",\"Figtree\",system-ui,sans-serif;--f-body:\"Figtree\",system-ui,sans-serif;--f-note:\"Caveat\",\"Segoe Print\",cursive} .ds-hand{margin:16px;font:600 clamp(22px,2.2vw,28px)/1.05 var(--f-note);color:var(--lilac-ink);transform:rotate(-5deg);transform-origin:0 50%;max-width:18ch}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Candy Subscription Box",
+    "overview": "**Creative North Star: \"The Candy Subscription Box\"**\n\nThe site opens like a candy-coloured subscription box: flat fields of sunflower yellow, hot pink, aqua and lilac sit on white paper, each with very round corners and a wavy blob one tint lighter inside. Everything on top of those fields is chunky and friendly. Headlines are heavy rounded grotesque set tight and huge, controls are fat pills, cards and stickers rest slightly tilted and straighten when touched, and a handwritten script adds the occasional aside. All type is a near-black aubergine ink, never grey on colour. The world follows aardvarkbookclub.com in spirit (pill nav, arrow-cap buttons, floating 3D objects that turn with scroll) and swaps in its own palette and free, self-hosted faces.\n\nDensity is low and the scale is loud. A section is usually one idea: one giant headline, one field of colour, one row of stickers or cards. Depth comes from real 3D CSS slabs in the hero, soft aubergine-tinted ambient shadows under lifted things, and the tilt itself, not from gradients or glass. Motion is scroll-scrubbed and smoothed, with words that rise once on load and a ticker tape that runs; with reduced motion everything rests in its final pose and nothing moves.\n\nThe world is light-only (`color-scheme: light`); the earlier dark mode was dropped on purpose. The same world carries into the printable A4 CV (yellow header field, pink pill section labels, lilac tag chips) and the CV drawer on the home page.",
+    "keyCharacteristics": [
+      "Flat candy fields on white, each with a same-hue lighter blob; no gradients.",
+      "Ink-only type at 900 weight, tight leading (0.82 to 0.95) and negative tracking.",
+      "Pills and circles for every control; 999px radius is the default shape of interaction.",
+      "Tilted stickers and cards (between -3deg and 3deg) that straighten and lift on hover.",
+      "CSS-built 3D slabs that turn with scroll, smoothed, with a slow idle bob.",
+      "Caveat handwritten asides, rotated, in lilac-ink or ink.",
+      "Light-only."
+    ],
+    "rules": [
+      {
+        "name": "The Same-Hue Blob Rule",
+        "body": "A panel's blob is the same hue one step lighter than its field (yellow under butter, pink under #ff8af6, pink-2 under #ffc4fc, aqua-2 under #c9fbfc, lilac-2 under #d6cbf3). Never a second hue, never a gradient.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-On-Candy Rule",
+        "body": "Type on any candy field is ink. The only inversions are yellow or cream on an ink field and paper on an ink hover. Full-strength pink, aqua and lilac never carry text on white; the -ink variants do.",
+        "section": "colors"
+      },
+      {
+        "name": "The Colour Cycle Rule",
+        "body": "Repeated stickers and cards walk the palette in order yellow, pink-2, aqua-2, lilac-2 (cards), so no two neighbours share a field.",
+        "section": "colors"
+      },
+      {
+        "name": "The Heavy Only Rule",
+        "body": "Gabarito appears at 800 to 900 only, with negative tracking (-0.01em to -0.045em) and leading under 1. Lighter display weights do not exist in this world.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Money Rule",
+        "body": "Prices, facts and figures use tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Picked-Up Rule",
+        "body": "Shadows belong to objects that are tilted, floating or being touched. Panels and fields never cast shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Real Slab Rule",
+        "body": "A 3D object is built with actual edge faces of a darker shade of its face colour, so its thickness shows as it turns. No faked perspective images.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put every new section on white paper or one candy field from the palette, with the xl radius and the page gutter round it.",
+      "Do set all type in ink on candy fields, and use pink-ink, aqua-ink or lilac-ink when a hue must read on white.",
+      "Do make every control a pill or a circle, at least 44px tall on touch and 48px for primary buttons.",
+      "Do tilt stickers and cards between -3deg and 3deg and straighten them with a lift on hover, using cubic-bezier(.16,1,.3,1).",
+      "Do give every moving piece a resting pose that reduced-motion visitors see, fully visible and still.",
+      "Do keep the scrolling ticker tapes under the \"Professional\" and \"Personal\" part titles.",
+      "Do keep the footer stats link disguised as the plain word \"flour\", with no aria-label or title revealing stats.",
+      "Do start CV printing only when the visitor presses Print or clicks the printer.",
+      "Do take every fact, figure and name from PRODUCT.md; label illustrative data as illustrative.",
+      "Do self-host fonts from `assets/fonts` and record the source of every new raster."
+    ],
+    "donts": [
+      "Don't add a dark mode; the world is light-only.",
+      "Don't use gradients, glass, or blobs in a second hue.",
+      "Don't use hard offset shadows or put shadows on panels.",
+      "Don't set display type lighter than 800 or with open leading.",
+      "Don't put grey or white text on a candy field.",
+      "Don't use a Caveat note as a category label or kicker above a heading; notes are asides.",
+      "Don't invent testimonials, client results, metrics, press or job dates.",
+      "Don't auto-play the CV printer or trigger a download on drawer open."
+    ]
+  }
+}

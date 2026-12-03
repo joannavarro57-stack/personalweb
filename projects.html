@@ -4,86 +4,74 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Selected Projects | Bready Web Studios</title>
-<meta name="description" content="Selected projects from Bready Web Studios: Always Bready, Polybelle, Arbab Kebab, Feby's, Reece Music and Big Motors Co..">
-<meta name="theme-color" content="#0000ff">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%230000ff'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%23ffffff'%3EJN%3C/text%3E%3C/svg%3E">
-<style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;-webkit-font-smoothing:antialiased}img{max-width:100%}</style>
+<meta name="description" content="Selected projects from Bready Web Studios: Always Bready, Polybelle, Arbab Kebab, Feby's, Reece Music and Big Motors Co.">
+<meta name="theme-color" content="#ffd24a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23ffd24a'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='900' font-size='26' text-anchor='middle' fill='%231c1424'%3EJN%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="theme.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;900&family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap">
 <style>
-/* Workshop-label layout; colours, fonts and page background live in theme.css */
-a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 5px var(--bg)}
-.eyebrow,.tag{display:inline-block;background:var(--tape);color:var(--tapeink);font:600 11.5px/1.5 var(--f-mono);text-transform:uppercase;letter-spacing:.13em;padding:2px 8px 1px;border-radius:2px;box-shadow:inset 0 -2px 0 rgba(0,0,0,.25);white-space:normal;justify-self:start}
-.topnav{display:flex;justify-content:space-between;align-items:stretch;flex-wrap:wrap;background:var(--panel);color:var(--head);border:2px solid var(--line);min-height:54px}
-.topnav a{display:flex;align-items:center;padding:0 16px;color:inherit;text-decoration:none;font:800 13.5px/1 var(--f-body);text-transform:uppercase;letter-spacing:.04em;border-left:1px solid var(--line)}
-.topnav a:hover{background:var(--hl);color:var(--onhl)}
-.topnav .brand{gap:2px;padding:8px 16px 8px 12px;border-left:0;border-right:2px solid var(--line);font:900 24px/1 var(--f-display)!important;letter-spacing:.01em}
-.topnav .brand:hover{background:none;color:var(--head)}
-.brand .i{font-weight:900;background:var(--hl);color:var(--onhl);padding:1px 5px}
-.panel-hero{border:2px solid var(--line);background:var(--panel);padding:32px 30px}
-h1,h2,h3{text-wrap:balance}
-h1{font:900 clamp(44px,6.4vw,88px)/.92 var(--f-display);text-transform:uppercase;margin:16px 0 18px}
-h1 em,h1 mark{font-style:normal;display:inline-block;line-height:.92;background:var(--hl);color:var(--onhl);padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.sitefoot{padding:14px 18px;background:var(--foot);color:var(--onfoot);font:600 12px var(--f-mono);text-transform:uppercase;letter-spacing:.08em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.sitefoot a{color:inherit}
-.wrap{max-width:1200px;margin:0 auto;padding:20px 20px 48px}
-.hero{margin-top:22px}
-.lede{max-width:56ch;margin:0;color:var(--muted);font-size:18px}
-.sec-head{display:flex;align-items:center;gap:14px;margin:34px 0 14px}
-.sec-head h2{font:900 clamp(24px,2.6vw,32px)/1 var(--f-display);text-transform:uppercase;margin:0}
-.sec-head .r{flex:1;height:2px;background:var(--line)}
-.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-/* logo tiles stay light in dark mode so client logos keep their own backgrounds */
-.project-card{min-height:220px;display:grid;place-items:center;padding:24px;background:var(--tile);border:2px solid var(--line);color:var(--ink);text-decoration:none}
-a.project-card{transition:transform .15s,box-shadow .15s}
-a.project-card:hover,a.project-card:focus-visible{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--shadow),6px 6px 0 2px var(--line)}
-.project-card img{display:block;width:min(100%,180px);height:auto;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply}
-.project-card img.wide{width:min(100%,220px);aspect-ratio:2/1}
-.project-card img.logo-wide{width:min(100%,240px);aspect-ratio:auto;height:auto}
-.sitefoot{margin-top:32px}
-@media(max-width:700px){
- .panel-hero{padding:26px 20px}
- .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
- .project-card{min-height:180px;padding:18px}
-}
-@media(max-width:420px){.projects{gap:10px}.project-card{min-height:140px;padding:12px}}
-@media(prefers-reduced-motion:reduce){a.project-card{transition:none}}
-/* headings in electric blue */
-h1,h2,h3{color:var(--head)}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+.panel>.wrap{padding-inline:0}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end;gap:24px 48px;padding-top:clamp(100px,11vw,130px)}
+.hero .nw{white-space:nowrap}
+.hero h1{font-size:clamp(48px,7.4vw,112px);line-height:.88;letter-spacing:-.035em}
+.hero .lede{font-size:clamp(18px,1.6vw,21px);max-width:34ch;margin-bottom:26px}
+.hero .note{font-size:clamp(28px,3vw,40px);margin-bottom:18px}
+.grid-head{display:flex;justify-content:space-between;align-items:end;gap:12px 24px;flex-wrap:wrap;padding-top:clamp(56px,8vw,110px)}
+.grid-head h2{font-size:clamp(44px,6.4vw,96px)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px) clamp(16px,2.4vw,32px);margin:0;padding:clamp(28px,4vw,48px) 0 0;list-style:none}
+.cards .card{width:auto;padding:18px 18px 24px;border-radius:28px}
+.cards .card .logo-tile{aspect-ratio:4/3;--lp:clamp(20px,3vw,40px)}
+.grid-head .note{font-size:clamp(28px,3vw,40px)}
+.cards .card b{font-size:clamp(28px,3vw,44px)}
+.cards .card small{font-size:15px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.cards{grid-template-columns:1fr}.panel{padding:32px 22px}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <nav class="topnav" aria-label="Main navigation">
-    <a class="brand" href="index.html"><span class="i">B</span>ready Web Studios</a>
-    <a href="index.html">&larr; Home</a>
-  </nav>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+  <a class="logo" href="index.html">Bready Web Studios</a>
+  <ul class="pills">
+    <li><a href="index.html#professional">Professional</a></li>
+    <li><a href="index.html#personal">Personal</a></li>
+    <li><a href="projects.html" aria-current="page">Projects</a></li>
+  </ul>
+  <a class="btn" href="index.html#contact"><span>Contact</span><span class="cap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</nav>
 
-  <main>
-  <header class="hero panel-hero">
-    <div class="eyebrow">Selected work · Website design and development</div>
-    <h1>Good work.<br><em>Good people.</em></h1>
-    <p class="lede">A selection of businesses and brands I've worked with.</p>
+<main id="main">
+  <header class="panel yellow full">
+    <svg class="blob" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true"><path d="M0 600c140-90 260-30 400-70 170-48 200-230 400-250 170-18 280 80 400 60V800H0Z"/></svg>
+    <div class="wrap hero">
+      <h1 class="split"><span class="nw"><span class="w"><span style="--i:0">Good</span></span> <span class="w"><span style="--i:1">work.</span></span></span><br><span class="nw"><span class="w"><span style="--i:2">Good</span></span> <span class="w"><span style="--i:3">people.</span></span></span></h1>
+      <div>
+        <p class="note on-color">Website design and development</p>
+        <p class="lede">A selection of businesses and brands I've worked with.</p>
+      </div>
+    </div>
   </header>
 
-  <div class="sec-head"><h2>Client sites</h2><div class="r"></div><span class="eyebrow">6 live</span></div>
-  <section class="projects" aria-label="Project logos">
-    <a class="project-card" href="https://alwaysbready.me" target="_blank" rel="noopener noreferrer" aria-label="Visit the Always Bready website (opens in a new tab)"><img src="images/clients/always-bready.webp" width="480" height="480" alt="Always Bready"></a>
-    <a class="project-card" href="https://www.polybelle.me" target="_blank" rel="noopener noreferrer" aria-label="Visit the Polybelle website (opens in a new tab)"><img class="logo-wide" src="images/clients/polybelle.webp" width="480" height="86" alt="Polybelle Events Hall &amp; Studio"></a>
-    <a class="project-card" href="https://arbabkebab.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Arbab Kebab website (opens in a new tab)"><img src="images/clients/arbab-kebab.webp" width="400" height="400" alt="Arbab Kebab"></a>
-    <a class="project-card" href="https://febys.vercel.app/?preview=febys-preview" target="_blank" rel="noopener noreferrer" aria-label="Visit the Feby's website (opens in a new tab)"><img class="wide" src="images/clients/febys.webp" width="480" height="255" alt="Feby's"></a>
-    <a class="project-card" href="https://reecemusic.com" target="_blank" rel="noopener noreferrer" aria-label="Visit the Reece Music website (opens in a new tab)"><img src="images/clients/reece-music.webp" width="320" height="320" alt="Reece Music"></a>
-    <a class="project-card" href="https://bigmotorsco.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Big Motors Co. website (opens in a new tab)"><img class="wide" src="images/clients/big-motors.png" width="175" height="102" alt="Big Motors Co."></a>
+  <section class="wrap" aria-labelledby="sites-title">
+    <div class="grid-head"><h2 id="sites-title">Client sites</h2><p class="note">6 live</p></div>
+    <ul class="cards">
+      <li><a class="card" href="https://alwaysbready.me" target="_blank" rel="noopener noreferrer"><span class="logo-tile"><img src="images/clients/always-bready.webp" width="480" height="480" alt=""></span><b>Always Bready</b><small>alwaysbready.me<span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a class="card" href="https://www.polybelle.me" target="_blank" rel="noopener noreferrer"><span class="logo-tile"><img src="images/clients/polybelle.webp" width="480" height="86" alt=""></span><b>Polybelle</b><small>polybelle.me<span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a class="card" href="https://arbabkebab.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="logo-tile"><img src="images/clients/arbab-kebab.webp" width="400" height="400" alt=""></span><b>Arbab Kebab</b><small>arbabkebab.vercel.app<span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a class="card" href="https://febys.vercel.app/?preview=febys-preview" target="_blank" rel="noopener noreferrer"><span class="logo-tile"><img src="images/clients/febys.webp" width="480" height="255" alt=""></span><b>Feby's</b><small>febys.vercel.app<span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a class="card" href="https://reecemusic.com" target="_blank" rel="noopener noreferrer"><span class="logo-tile"><img src="images/clients/reece-music.webp" width="320" height="320" alt=""></span><b>Reece Music</b><small>reecemusic.com<span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a class="card" href="https://bigmotorsco.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="logo-tile"><img src="images/clients/big-motors.png" width="175" height="102" alt=""></span><b>Big Motors Co.</b><small>bigmotorsco.vercel.app<span class="sr"> (opens in a new tab)</span></small></a></li>
+    </ul>
   </section>
-  </main>
+</main>
 
-  <footer class="sitefoot">
-    <span>Bready Web Studios · Dubai, UAE</span><a href="pricing.html">Pricing</a>
-  </footer>
-</div>
+<footer class="site-foot">
+  <p class="big">Bready Web Studios</p>
+  <div class="row"><span>Bready Web Studios · Dubai, UAE</span><a class="subtle" href="pricing.html">Web design numbers</a></div>
+</footer>
 <script src="track.js" defer></script>
 </body>
 </html>

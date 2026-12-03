@@ -47,6 +47,15 @@
         ],
         "createdAt": "2026-12-03T07:46:45.155Z",
         "reason": "user confirmed: wants the floating CV tab glowing (2026-12-03)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T09:23:00.280Z",
+        "reason": "Claude: panels render 28-72px inset from theme.css .panel padding (finish reviewer confirmed on render); ticker tape is full-bleed by design"
       }
     ]
   }
