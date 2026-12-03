@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "pricing.html"
+        ],
+        "createdAt": "2026-12-01T11:25:45.227Z",
+        "reason": "Claude: 1440px render shows .pkg-head has 10px block padding; flag comes from Big Shoulders' tight line-height, not missing inset"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T11:28:30.487Z",
+        "reason": "user confirmed: keep the scrolling ticker (2026-12-01)"
+      }
+    ]
+  }
+}
